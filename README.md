@@ -30,8 +30,7 @@ Trabajo la ciberseguridad desde los dos lados: **defensa** (detección de amenaz
 ## 🎓 Formación
 
 - CFGS **ASIR** · Administración de Sistemas Informáticos en Red *(en curso)*
-- **CS50 Introduction to Cybersecurity** · Harvard University (edX) *(en curso)*
-- Labs de **PortSwigger Web Security Academy**
+- **EF English** · Inglés *(en curso)*
 
 ## 🧰 Herramientas
 
@@ -47,10 +46,10 @@ Trabajo la ciberseguridad desde los dos lados: **defensa** (detección de amenaz
 
 ## 📂 Qué vas a encontrar aquí
 
-- Apuntes de redes, enumeración y pentesting
-- Writeups de laboratorios en plataformas autorizadas
-- Análisis de capturas de tráfico desde el punto de vista Blue Team
-- Scripts y pequeñas herramientas de automatización
+- 📈 **Mi evolución:** el registro de mi aprendizaje y progreso en ciberseguridad
+- 🧪 **Laboratorios resueltos:** writeups paso a paso de labs y máquinas en plataformas autorizadas
+- 🔍 **Investigaciones:** análisis de incidentes, vulnerabilidades y amenazas reales
+- 🛡️ **Casos prácticos SOC:** análisis de tráfico y logs para detectar amenazas
 
 ## ⚖️ Ética
 
