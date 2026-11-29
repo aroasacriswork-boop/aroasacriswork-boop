@@ -8,6 +8,21 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:aroasacris.work@gmail.com)
 [![Mis laboratorios](https://img.shields.io/badge/Mis_laboratorios-2F81F7?style=for-the-badge)](https://github.com/aroasacriswork-boop/laboratorios)
 
+<details>
+<summary><b>💼 Mi porfolio</b></summary>
+
+<br>
+
+| Proyecto | Qué incluye |
+|---|---|
+| 🧪 **[Laboratorios de ciberseguridad](https://github.com/aroasacriswork-boop/laboratorios)** | Mi repositorio principal: labs, investigaciones y casos SOC |
+| 📈 [Mi evolución](https://github.com/aroasacriswork-boop/laboratorios/tree/main/01-evolucion) | Mis hitos y lo que estoy aprendiendo |
+| 🧪 [Laboratorios resueltos](https://github.com/aroasacriswork-boop/laboratorios/tree/main/02-laboratorios-resueltos) | Writeups paso a paso |
+| 🔍 [Investigaciones](https://github.com/aroasacriswork-boop/laboratorios/tree/main/03-investigaciones) | Análisis de incidentes y amenazas |
+| 🛡️ [Casos prácticos SOC](https://github.com/aroasacriswork-boop/laboratorios/tree/main/04-casos-soc) | Análisis de tráfico y logs |
+
+</details>
+
 </div>
 
 ## 👋 Sobre mí
