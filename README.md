@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aroa-solaz-sacristan-15b939410)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:aroasacris.work@gmail.com)
 [![Mis laboratorios](https://img.shields.io/badge/Mis_laboratorios-2F81F7?style=for-the-badge)](https://github.com/aroasacriswork-boop/laboratorios)
-[![Mi porfolio](https://img.shields.io/badge/Mi_porfolio-Pr%C3%B3ximamente-8957E5?style=for-the-badge)](#)
+[![Mi porfolio](https://img.shields.io/badge/Mi_porfolio-8957E5?style=for-the-badge)](https://aroasacriswork-boop.github.io)
 
 </div>
 
