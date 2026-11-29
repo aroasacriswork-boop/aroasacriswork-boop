@@ -100,7 +100,13 @@ flowchart LR
 
 <br>
 
-Todo lo que publico lo he hecho en **laboratorios propios o en plataformas que lo autorizan**. No publico detalles de vulnerabilidades de programas de bug bounty sin permiso del programa.
+Mi trabajo se rige por los principios del hacking ético:
+
+- 🔐 **Solo con autorización:** únicamente pruebo sistemas propios o aquellos para los que tengo permiso explícito y un alcance definido.
+- 🧪 **Laboratorios controlados:** todo lo que publico lo he hecho en laboratorios propios o en plataformas que lo autorizan. En Hack The Box, por ejemplo, solo publico máquinas retiradas.
+- 📣 **Divulgación responsable:** si encuentro una vulnerabilidad, la comunico de forma privada a quien corresponde y no publico detalles sin su permiso, tampoco en programas de bug bounty.
+- 🤐 **Confidencialidad:** nunca publico datos personales, credenciales ni información de empresas o clientes.
+- 🎯 **Fin educativo y defensivo:** comparto lo que aprendo para ayudar a proteger sistemas, nunca para causar daño.
 
 </details>
 
