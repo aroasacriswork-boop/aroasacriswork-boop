@@ -91,15 +91,10 @@ flowchart LR
 
 ## 📂 Qué vas a encontrar aquí
 
-- 📈 **[Mi evolución](https://github.com/aroasacriswork-boop/laboratorios/tree/main/01-evolucion):** el registro de mi aprendizaje y progreso en ciberseguridad
-- 🧪 **[Laboratorios resueltos](https://github.com/aroasacriswork-boop/laboratorios/tree/main/02-laboratorios-resueltos):** writeups paso a paso de labs y máquinas en plataformas autorizadas
-- 🔍 **[Investigaciones](https://github.com/aroasacriswork-boop/laboratorios/tree/main/03-investigaciones):** análisis de incidentes, vulnerabilidades y amenazas reales
-- 🛡️ **[Casos prácticos SOC](https://github.com/aroasacriswork-boop/laboratorios/tree/main/04-casos-soc):** análisis de tráfico y logs para detectar amenazas
+- 🧪 **[Mi homelab](https://github.com/aroasacriswork-boop/laboratorios/tree/main/00-homelab):** el laboratorio donde practico, montado con pfSense, Kali y Metasploitable2 en una red segmentada.
+- 📂 **[Laboratorios](https://github.com/aroasacriswork-boop/laboratorios):** mis writeups de pentesting y casos SOC. Lo voy ampliando según voy completando cada reto.
 
-<details>
-<summary><b>⚖️ Ética</b></summary>
-
-<br>
+## ⚖️ Ética
 
 Mi trabajo se rige por los principios del hacking ético:
 
@@ -108,7 +103,5 @@ Mi trabajo se rige por los principios del hacking ético:
 - 📣 **Divulgación responsable:** si encuentro una vulnerabilidad, la comunico de forma privada a quien corresponde y no publico detalles sin su permiso, tampoco en programas de bug bounty.
 - 🤐 **Confidencialidad:** nunca publico datos personales, credenciales ni información de empresas o clientes.
 - 🎯 **Fin educativo y defensivo:** comparto lo que aprendo para ayudar a proteger sistemas, nunca para causar daño.
-
-</details>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%" alt="" />
