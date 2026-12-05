@@ -20,7 +20,7 @@ Trabajo la ciberseguridad desde los dos lados: **defensa** (detección de amenaz
 | Certificación | Emisor |
 |---|---|
 | eJPTv2 · Junior Penetration Tester | INE Security |
-| CompTIA Security+ | CompTIA |
+| CompTIA Security+ *(en proceso)* | CompTIA |
 
 ## 🗺️ Mi ruta
 
@@ -33,8 +33,8 @@ flowchart LR
     classDef hecho fill:#238636,stroke:#2ea043,color:#ffffff
     classDef curso fill:#1f6feb,stroke:#388bfd,color:#ffffff
     classDef meta fill:#161b22,stroke:#8b949e,color:#c9d1d9,stroke-dasharray:5 5
-    class B,C hecho
-    class A curso
+    class B hecho
+    class A,C curso
     class D,E meta
 ```
 
@@ -85,7 +85,7 @@ flowchart LR
 <summary><b>🎓 Formación</b></summary>
 
 - CFGS **ASIR** · Administración de Sistemas Informáticos en Red *(en curso)*
-- **EF English** · Inglés *(en curso)*
+- **EF English** · Inglés, nivel **B2** *(en proceso)*
 
 </details>
 
